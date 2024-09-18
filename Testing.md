@@ -1,6 +1,4 @@
 
-# Testing
-
 Our testing for the cloud system was as follows:
 ## 1. **Testing connection to WiFi**
 
