@@ -21,6 +21,6 @@ Firebase offers several storage options:
 
 When we were choosing which of these options we would use as our storage, we decided on Realtime Database due to the ease of use, as well as the simple HTTP request formatting necessary. For example, Firestore's API needs a long string that contains an API key, which would take a long time to setup and would be harder to maintain. Realtime Database, on the other hand, can be set to public, such that we can automatically POST data to it without setting up authorization.
 
-## Seperate files for the game and uploading to cloud?
+## Separate files for the game and uploading to cloud?
 
-We had initially planned to separate the game and the uploading components into seperate files, and then maybe write a bash script or a python script that would run these in sequence, but we decided that this is too complex, and it would be much easier and more straightforward to contain all code into the same file. Therefore, we added new functions into the `exercise_game.py` file to connect to WiFi and upload data to the cloud. 
+We initially planned to separate the game and uploading components into distinct files and then potentially write a bash or Python script to run them in sequence. However, we found this approach to be overly complex. Instead, we decided to consolidate all code into a single file. Consequently, we added new functions to the `exercise_game.py` file to handle WiFi connections and cloud data uploads.
