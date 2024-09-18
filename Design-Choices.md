@@ -1,3 +1,6 @@
+# How do you play multiple notes at once with PWM?
+
+Harmony, the act of playing multiple notes at once, is integral to music. When tasked with playing a song from the speaker, we knew we wanted to achieve producing harmonies, despite the limitations of driving a speaker using PWM. As two different notes are sound waves with different fundamental frequencies, and as driving with PWM is, over discrete periods of time, a single frequency, the ability to truly play two notes at once is limited. However, the human ear can only hear so quickly. By modulating the note we were playing faster than noticeable, we were able to create the illusion of playing multiple notes at the same time. With some additional parameter tuning, such as how quickly we modulate the notes and the duty cycle of the PWM, we were able to eliminate the artifacts this caused to a reasonable degree. We chose the song "Fein" by Travis Scott because of how similarly the square-wave tone of the speaker sounds to the synth during the intro of the song.
 
 # Cloud System
 
