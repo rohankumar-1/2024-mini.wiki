@@ -4,6 +4,8 @@
 
 Video of the sound being played: [Youtube Link](https://youtu.be/v1gJNm3-UOM)
 
+> The video is very soft, so please turn up volume. The tone is intentionally blocky.
+
 # Exercise 3
 
 Below is a video of the game being played, an image of the output, and an image of that output being recorded in Firebase.
