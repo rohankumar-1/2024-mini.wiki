@@ -3,6 +3,7 @@
 # Exercise 2
 
 Below is a video of the sound being played.
+[Youtube Link](https://youtu.be/v1gJNm3-UOM)
 
 # Exercise 3
 
